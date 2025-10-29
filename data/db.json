@@ -1,0 +1,48 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Ordinateur Portable",
+      "category": "Informatique",
+      "price": 899.99,
+      "quantity": 15,
+      "minStock": 5,
+      "supplier": "TechCorp",
+      "sku": "LAP-001",
+      "lastUpdated": "2024-01-15"
+    },
+    {
+      "id": 2,
+      "name": "Souris Gaming",
+      "category": "Informatique",
+      "price": 49.99,
+      "quantity": 32,
+      "minStock": 10,
+      "supplier": "GameTech",
+      "sku": "MOU-001",
+      "lastUpdated": "2024-01-14"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Informatique",
+      "description": "Produits informatiques et accessoires"
+    },
+    {
+      "id": 2,
+      "name": "Bureau",
+      "description": "Fournitures de bureau"
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "productId": 1,
+      "type": "entree",
+      "quantity": 10,
+      "date": "2024-01-15",
+      "reason": "Réapprovisionnement"
+    }
+  ]
+}
