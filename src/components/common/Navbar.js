@@ -8,7 +8,7 @@ const Navbar = () => {
 
   const menuItems = [
     { path: '/', icon: Home, label: 'Dashboard' },
-    { path: '/products', icon: Package, label: 'Produits' },
+    { path: '/Produits', icon: Package, label: 'Produits' },
     { path: '/categories', icon: Layers, label: 'Catégories' },
     { path: '/reports', icon: BarChart3, label: 'Rapports' }
   ];
